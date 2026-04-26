@@ -1,0 +1,16 @@
+complaint_id,category,priority,reason,flag
+PM-202401,Pothole,Standard,Classified as Pothole based on keywords 'pothole'.,
+PM-202402,Pothole,Urgent,Classified as Pothole based on keywords 'pothole' and escalated to Urgent due to safety keywords 'school'.,
+PM-202406,Flooding,Standard,Classified as Flooding based on keywords 'flood'.,
+PM-202408,Flooding,Standard,Classified as Flooding based on keywords 'flood'.,
+PM-202410,Streetlight,Standard,Classified as Streetlight based on keywords 'streetlight'.,
+PM-202411,Streetlight,Urgent,Classified as Streetlight based on keywords 'streetlight' and escalated to Urgent due to safety keywords 'hazard'.,
+PM-202413,Waste,Standard,Classified as Waste based on keywords 'garbage'.,
+PM-202418,Other,Standard,Complaint categorized as Other because the description 'Wedding venue playing music p...' does not match known categories.,NEEDS_REVIEW
+PM-202419,Other,Standard,Complaint categorized as Other because the description 'Road surface cracked and sinki...' does not match known categories.,NEEDS_REVIEW
+PM-202420,Other,Urgent,Complaint categorized as Other because the description 'Manhole cover missing. Risk of...' does not match known categories and escalated to Urgent due to safety keywords 'injury'.,NEEDS_REVIEW
+PM-202427,Flooding,Standard,Classified as Flooding based on keywords 'flood'.,
+PM-202428,Other,Standard,Complaint categorized as Other because the description 'Dead animal not removed for 36...' does not match known categories.,NEEDS_REVIEW
+PM-202430,Heritage Damage,Standard,Classified as Heritage Damage based on keywords 'heritage'.,
+PM-202433,Waste,Standard,Classified as Waste based on keywords 'waste'.,
+PM-202446,Other,Urgent,Complaint categorized as Other because the description 'Footpath tiles broken and uptu...' does not match known categories and escalated to Urgent due to safety keywords 'fell'.,NEEDS_REVIEW
